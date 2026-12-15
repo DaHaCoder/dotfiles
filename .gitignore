@@ -1,2 +1,10 @@
 .config/musikcube/**/*.db*
 .config/musikcube/**/*.db*
+
+# musikcube runtime, database, logs & local paths
+.config/musikcube/1/
+.config/musikcube/*.db*
+.config/musikcube/thumbs/
+.config/musikcube/libraries.json
+.config/musikcube/session.json
+.config/musikcube/stderr.txt
